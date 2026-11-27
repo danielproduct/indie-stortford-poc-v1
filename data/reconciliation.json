@@ -1,0 +1,627 @@
+{
+  "sourceCommit": "2a65425a498be4bf68d3be20b2584ce077d9b65e",
+  "status": "local-candidate; not a publication approval",
+  "originalRecords": 42,
+  "originalFieldChanges": [],
+  "publicationApproved": false,
+  "changes": [
+    {
+      "id": 1,
+      "name": "Ace of Lanes",
+      "categoryIds": [
+        "food-drink",
+        "leisure"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 2,
+      "name": "Cibo",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 3,
+      "name": "Coffee Lab",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Regional Independent",
+      "filterMembership": "regional",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 4,
+      "name": "Café Mocha",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 5,
+      "name": "Finery & Co",
+      "categoryIds": [
+        "shopping"
+      ],
+      "sourceClassification": "Regional Independent",
+      "filterMembership": "regional",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 6,
+      "name": "Elements Outdoor Living",
+      "categoryIds": [
+        "home-gifts"
+      ],
+      "sourceClassification": "Local / Regional Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 7,
+      "name": "Muse Boutique",
+      "categoryIds": [
+        "shopping"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 8,
+      "name": "Hair by Elements",
+      "categoryIds": [
+        "hair-beauty"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 9,
+      "name": "Stok Florist",
+      "categoryIds": [
+        "home-gifts"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 10,
+      "name": "South Street Pantry",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 11,
+      "name": "Paise Wine Bar",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 12,
+      "name": "F. Cooke of Bishop’s Stortford",
+      "categoryIds": [
+        "food-drink",
+        "shopping"
+      ],
+      "sourceClassification": "Local / Regional Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 13,
+      "name": "Ashwell & Barrie Opticians",
+      "categoryIds": [
+        "health-wellbeing"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 14,
+      "name": "Delicatessen di Leo",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent Group",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 15,
+      "name": "Pasticceria di Leo",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent Group",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 16,
+      "name": "Chateau Cafe",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 17,
+      "name": "Coffee House",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 18,
+      "name": "Doxy’s",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 19,
+      "name": "Host Bar and Grill",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent Group",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 20,
+      "name": "Nostimo",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 21,
+      "name": "Onlyra Greek Bakehouse",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 22,
+      "name": "No. 14",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 23,
+      "name": "Roni’s",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 24,
+      "name": "Skew",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 25,
+      "name": "Pircio",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 26,
+      "name": "The Bishop’s Cave",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Regional Independent",
+      "filterMembership": "regional",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 27,
+      "name": "Rosey Lea Tea Room",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Regional Independent",
+      "filterMembership": "regional",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 28,
+      "name": "Bishop’s Butchers",
+      "categoryIds": [
+        "food-drink",
+        "shopping"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 29,
+      "name": "Potter Street Fishmongers",
+      "categoryIds": [
+        "food-drink",
+        "shopping"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 30,
+      "name": "Ruby Room",
+      "categoryIds": [
+        "shopping"
+      ],
+      "sourceClassification": "Regional Independent",
+      "filterMembership": "regional",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 31,
+      "name": "Carlu’s Curios and Creations",
+      "categoryIds": [
+        "home-gifts"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 32,
+      "name": "Clifford Burr Bridal",
+      "categoryIds": [
+        "shopping"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 33,
+      "name": "Friends Dress Agency",
+      "categoryIds": [
+        "shopping"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 34,
+      "name": "Fashion Flooring and Interiors",
+      "categoryIds": [
+        "home-gifts"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 35,
+      "name": "Rickmores Electrical",
+      "categoryIds": [
+        "shopping",
+        "local-services"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 36,
+      "name": "Zelley",
+      "categoryIds": [
+        "shopping"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 37,
+      "name": "Click Click",
+      "categoryIds": [
+        "shopping",
+        "local-services"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 38,
+      "name": "ALAMASIA Collection",
+      "categoryIds": [
+        "shopping"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 39,
+      "name": "Caffè Thyme",
+      "categoryIds": [
+        "food-drink"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 40,
+      "name": "Eat 17",
+      "categoryIds": [
+        "food-drink",
+        "shopping"
+      ],
+      "sourceClassification": "Independent operator / symbol-group",
+      "filterMembership": "qualified",
+      "evidenceBasis": "legacy assertion, duplicated description is not evidence",
+      "sourceEvidenceRecordedAt": null,
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 41,
+      "name": "The Gent's Barber Club",
+      "categoryIds": [
+        "hair-beauty"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "preserved dated evidence",
+      "sourceEvidenceRecordedAt": "2026-11-09",
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    },
+    {
+      "id": 42,
+      "name": "Fin & Fur",
+      "categoryIds": [
+        "shopping"
+      ],
+      "sourceClassification": "Local Independent",
+      "filterMembership": "local",
+      "evidenceBasis": "preserved dated evidence",
+      "sourceEvidenceRecordedAt": "2026-11-16",
+      "publicationStatus": "review",
+      "candidateIncluded": true,
+      "requiresEditorialReview": true
+    }
+  ],
+  "pendingNameChecks": [
+    {
+      "id": 9,
+      "currentName": "Stok Florist",
+      "candidateName": "Stock Florist"
+    },
+    {
+      "id": 11,
+      "currentName": "Paise Wine Bar",
+      "candidateName": "Paisà Wine Bar"
+    },
+    {
+      "id": 21,
+      "currentName": "Onlyra Greek Bakehouse",
+      "candidateName": "Olyra Greek Bakehouse"
+    }
+  ],
+  "notes": [
+    "Original names and fields remain unchanged. Candidate name corrections are not applied.",
+    "Dated evidence for records 41 and 42 is preserved, not newly reverified.",
+    "All 42 records remain visible in the isolated candidate. Release requires separate record-level editorial approval.",
+    "Normalized categories use existing descriptions and categories. No business facts or coordinates are fabricated."
+  ]
+}

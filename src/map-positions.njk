@@ -1,0 +1,6 @@
+---
+permalink: /assets/map-positions.css
+eleventyExcludeFromCollections: true
+---
+{% for business in directory.businesses %}#map-pin-{{ business.id }} { left: {{ business.legacy.x }}%; top: {{ business.legacy.y }}%; }
+{% endfor %}

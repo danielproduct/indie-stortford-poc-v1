@@ -1,0 +1,17 @@
+{
+  "name": "Discover Independents",
+  "mode": "review",
+  "baseUrl": "http://127.0.0.1:4173",
+  "robots": "noindex, nofollow",
+  "email": "danielthenews@gmail.com",
+  "operatorApproved": false,
+  "sourceCommit": "2a65425a498be4bf68d3be20b2584ce077d9b65e",
+  "feedbackUrl": "https://docs.google.com/forms/d/e/1FAIpQLSedYda8zfHdKll_BTI8QBj7o9Xx86jO32GnyeT_-n5ucp_q-w/viewform",
+  "enquiryUrl": "mailto:danielthenews@gmail.com?subject=Discover%20Independents%20%7C%20Business%20enquiry&body=Business%20name%3A%0ABusiness%20address%3A%0ABusiness%20website%20or%20social%20media%3A%0AWhat%20would%20you%20like%20to%20share%20or%20correct%3F%0A",
+  "reviewDate": "2026-11-27",
+  "adsEnabled": false,
+  "analyticsEnabled": false,
+  "allowedLocationIds": [
+    "bishops-stortford"
+  ]
+}

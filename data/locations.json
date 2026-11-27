@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bishops-stortford",
+    "slug": "bishops-stortford",
+    "name": "Bishop’s Stortford",
+    "status": "published",
+    "description": "Discover independently operated places to eat, shops and local services in Bishop’s Stortford. Explore the directory, read the recorded local stories and follow useful business links.",
+    "aliases": [
+      "bishops stortford",
+      "bishop's stortford"
+    ],
+    "coverage": "The businesses carried forward from the Bishop’s Stortford prototype; no distance or postcode-boundary claims."
+  },
+  {
+    "id": "harlow",
+    "slug": "harlow",
+    "name": "Harlow",
+    "status": "draft"
+  },
+  {
+    "id": "bury-st-edmunds",
+    "slug": "bury-st-edmunds",
+    "name": "Bury St Edmunds",
+    "status": "draft"
+  }
+]

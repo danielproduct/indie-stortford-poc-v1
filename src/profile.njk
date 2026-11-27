@@ -1,0 +1,18 @@
+---
+layout: base.njk
+pagination:
+  data: directory.profiles
+  size: 1
+  alias: business
+permalink: "{{ business.profileUrl }}"
+eleventyComputed:
+  title: "{{ business.name }} in {{ business.locationName }}"
+  description: "{{ business.description }}"
+---
+<div class="container profile-page">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ business.locationUrl }}">{{ business.locationName }}</a><span aria-hidden="true">/</span><span>{{ business.name }}</span></nav>
+  <a class="back-link" href="{{ business.locationUrl }}#business-{{ business.id }}">← Back to {{ business.locationName }}</a>
+  <header><p class="eyebrow">{{ business.category }}</p><h1>{{ business.name }}</h1><p class="badge">{{ business.verificationLabel }}</p></header>
+  {% include "business-information.njk" %}
+  <aside class="manual-review-note"><h2>Something we should update?</h2><p>Corrections are reviewed before publication. A suggestion does not automatically add or verify a business.</p><a class="button button-secondary" href="{{ business.enquiryUrl }}">Suggest a correction by email</a><p class="small">Or email <a href="mailto:{{ directory.site.email }}">{{ directory.site.email }}</a>.</p></aside>
+</div>

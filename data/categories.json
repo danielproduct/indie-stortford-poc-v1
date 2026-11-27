@@ -1,0 +1,30 @@
+[
+  {
+    "id": "food-drink",
+    "label": "Food & drink"
+  },
+  {
+    "id": "shopping",
+    "label": "Shopping"
+  },
+  {
+    "id": "hair-beauty",
+    "label": "Hair & beauty"
+  },
+  {
+    "id": "health-wellbeing",
+    "label": "Health & wellbeing"
+  },
+  {
+    "id": "home-gifts",
+    "label": "Home & gifts"
+  },
+  {
+    "id": "leisure",
+    "label": "Leisure & entertainment"
+  },
+  {
+    "id": "local-services",
+    "label": "Local services"
+  }
+]

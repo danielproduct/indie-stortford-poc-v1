@@ -1,0 +1,13 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>{{ directory.site.baseUrl }}/</loc></url>
+{% for location in directory.publishedLocations %}<url><loc>{{ directory.site.baseUrl }}/{{ location.slug }}/</loc></url>
+{% endfor %}{% for business in directory.profiles %}<url><loc>{{ directory.site.baseUrl }}{{ business.profileUrl }}</loc></url>
+{% endfor %}<url><loc>{{ directory.site.baseUrl }}/about/</loc></url>
+<url><loc>{{ directory.site.baseUrl }}/contact/</loc></url>
+<url><loc>{{ directory.site.baseUrl }}/privacy/</loc></url>
+</urlset>
