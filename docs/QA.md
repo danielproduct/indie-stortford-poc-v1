@@ -23,7 +23,7 @@ Performance evidence is retained with every run and timestamp, including the ini
 | --- | --- |
 | DI-01 | National B introduction and first-town card; browser/visual PASS |
 | DI-02 | Data-driven town/profile templates; only Stortford output; PASS |
-| DI-03 | All 42 original fields retained; reconciliation ledger complete; factual editorial approvals outstanding |
+| DI-03 | All original fields for 42 records retained; reconciliation ledger complete; factual editorial approvals outstanding |
 | DI-04 | Name/category/tag/description/location-token search, deterministic rank and URL state; PASS |
 | DI-05 | Combined category/independence/evidence filters and reset; PASS |
 | DI-06 | Qualified information, preserved real actions, no fabricated coordinates; PASS for migration; external destinations not freshly validated |
