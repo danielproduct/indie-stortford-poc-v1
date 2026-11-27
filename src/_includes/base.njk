@@ -57,6 +57,7 @@
       <a href="{{ directory.site.feedbackUrl }}" target="_blank" rel="noopener noreferrer">Feedback <span class="visually-hidden">(opens in a new tab)</span></a>
     </nav>
     <p>Find something different. Support independent.</p>
+    {% if directory.site.mode == "review" %}<p>Public review version. Listing information remains subject to editorial review.</p>{% endif %}
   </footer>
 </body>
 </html>

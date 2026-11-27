@@ -1,7 +1,7 @@
 {
   "name": "Discover Independents",
   "mode": "review",
-  "baseUrl": "http://127.0.0.1:4173",
+  "baseUrl": "https://discoverindependents.co.uk",
   "robots": "noindex, nofollow",
   "email": "danielthenews@gmail.com",
   "operatorApproved": false,

@@ -1,8 +1,8 @@
 # Discover Independents
 
-Phase 2 local review candidate, 27 November 2026. Approved direction: **B - Street stories**. The national homepage introduces the brand; the secondary directory is at `/bishops-stortford/`. Bishop's Stortford is the only launch-market target.
+Phase 2 public review candidate, 27 November 2026. Approved direction: **B - Street stories**. The national homepage introduces the brand; the secondary directory is at `/bishops-stortford/`. Bishop's Stortford is the only launch-market target.
 
-This checkout is a local implementation and QA deliverable. Owner UAT, editorial approval and public release remain separate. Do not push this branch while connected hosting can publish it automatically.
+Daniel explicitly authorized deployment of the public review version to https://discoverindependents.co.uk on 27 November 2026. This checkout prepares that artifact; this note does not claim deployment has occurred. Owner UAT, editorial approval, operator/privacy completion and the full release remain separate. Keep review mode, noindex, all 42 record review decisions and disabled analytics/advertising until separately approved. Do not push this branch while connected hosting can publish it automatically.
 
 ## Run locally
 
@@ -24,7 +24,7 @@ Open http://127.0.0.1:4173/. The server binds only to this computer. Stop it wit
 - `data/preservation-baseline.json`: immutable 42-record preservation snapshot.
 - `data/reconciliation.json`: every ID, category mapping, evidence basis and unresolved name checks.
 - `data/locations.json`: location configuration; Harlow/Bury St Edmunds remain draft.
-- `data/site.json`: local review configuration, public contact routes and release flags.
+- `data/site.json`: public review canonical domain, public contact routes and release flags.
 - `src/`: reusable Eleventy pages, shared layouts and browser assets.
 - `lib/`: shared discovery and data-validation contracts.
 - `scripts/`, `tests/`: build, validation, loopback preview and regression checks.
@@ -33,7 +33,7 @@ Build preparation reads the editable JSON and generates `src/_data/directory.jso
 
 The original root index.html/about.html/privacy.html remain unchanged as source history. Eleventy takes input only from `src/`. **Only `dist/` is a public site artifact.** Do not publish the repository root, audit reports, preservation exports, tests or handover files.
 
-Read [Data and content](docs/DATA.md), [QA and acceptance](docs/QA.md) and [Release preparation](docs/RELEASE.md). The earlier commercial-launch document is retained as dated history; its root-output/Pages proposal is superseded by the Phase 2 build boundary here. No hosting migration is performed.
+Read [Data and content](docs/DATA.md), [QA and acceptance](docs/QA.md) and [Release preparation](docs/RELEASE.md). The earlier commercial-launch document is retained as dated history; its root-output/Pages proposal is superseded by the Phase 2 build boundary here. Cloudflare public review hosting is the authorized target; confirm actual deployment and domain behavior independently after upload.
 
 ## Commands
 
