@@ -1,0 +1,9 @@
+{
+  "sourceCommit": "f9985f9fabb726e492652e8a5fa88b28fc78c59b",
+  "previousProductionCommit": "2a65425a498be4bf68d3be20b2584ce077d9b65e",
+  "rollbackVersion": "d0e10eb7-48ae-4fda-b11a-e57f6180a36f",
+  "zipSha256": "cb587fc031a0d59b3acc186a408971fd25fefec052edec69595ecbefd319eea2",
+  "artifactFingerprint": "8928430f8b360e39097de38f834e3c262be57aed57d78f01741990407bf6fbfd",
+  "analyticsEnabled": false,
+  "publicFiles": 18
+}
