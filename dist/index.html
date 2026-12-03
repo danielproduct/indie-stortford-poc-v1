@@ -25,6 +25,13 @@
   <link rel="stylesheet" href="/assets/site.css">
   
   
+  <script id="analytics-config" type="application/json">{
+    "enabled":true,"containerId":"GTM-5GGVG2WH","measurementId":"G-Z441ZV7L9S",
+    "pageLocation":"https://discoverindependents.co.uk/","pageTitle":"Discover Independents",
+    "locationId":"none",
+    "businessId":null
+  }</script>
+  <script src="/assets/analytics.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -33,7 +40,7 @@
     <nav aria-label="Main navigation">
       <a href="/#first-town">Explore</a>
       <a href="/about/">About</a>
-      <a class="nav-suggestion" href="/contact/">Suggest a business</a>
+      <a class="nav-suggestion" data-analytics-action="suggestion" href="/contact/">Suggest a business</a>
     </nav>
   </header>
   <main id="main" tabindex="-1"><div class="container">
@@ -58,16 +65,23 @@
     <div><p class="eyebrow">Our first town</p><h2 id="first-town-heading">Bishop’s Stortford</h2><p>Our first and currently only available town.</p></div>
     <a class="button" href="/bishops-stortford/">Explore Bishop’s Stortford</a>
   </section>
-  <aside class="home-suggest"><h2>Know a place we should include?</h2><a href="/contact/">Suggest a business by email <span aria-hidden="true">→</span></a></aside>
+  <aside class="home-suggest"><h2>Know a place we should include?</h2><a data-analytics-action="suggestion" href="/contact/">Suggest a business by email <span aria-hidden="true">→</span></a></aside>
 </div>
 </main>
   <footer class="site-footer container">
     <nav aria-label="Footer navigation">
       <a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSedYda8zfHdKll_BTI8QBj7o9Xx86jO32GnyeT_-n5ucp_q-w/viewform" target="_blank" rel="noopener noreferrer">Feedback <span class="visually-hidden">(opens in a new tab)</span></a>
+      <button type="button" id="analytics-choices" class="privacy-choice" hidden>Analytics choices</button>
+      <a data-analytics-action="feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSedYda8zfHdKll_BTI8QBj7o9Xx86jO32GnyeT_-n5ucp_q-w/viewform" target="_blank" rel="noopener noreferrer">Feedback <span class="visually-hidden">(opens in a new tab)</span></a>
     </nav>
     <p>Find something different. Support independent.</p>
     <p>Public review version. Listing information remains subject to editorial review.</p>
   </footer>
+  <section id="analytics-consent" class="consent-panel" aria-labelledby="consent-heading" hidden>
+    <div><h2 id="consent-heading" tabindex="-1">Your analytics choice</h2><p>With your permission, Google Analytics helps us understand how people use the directory. Optional analytics stay off until you accept. Your search terms and full outbound links are not sent.</p><p><a href="/privacy/">Read privacy information</a></p></div>
+    <div class="consent-actions"><button type="button" data-analytics-choice="accepted">Accept analytics</button><button type="button" data-analytics-choice="rejected">Reject analytics</button></div>
+    <p id="consent-current" class="small" role="status"></p>
+    <button type="button" id="analytics-close" class="privacy-choice" hidden>Close analytics choices</button>
+  </section>
 </body>
 </html>

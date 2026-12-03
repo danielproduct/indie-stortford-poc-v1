@@ -32,6 +32,13 @@
   <link rel="stylesheet" href="/assets/site.css">
   
   
+  <script id="analytics-config" type="application/json">{
+    "enabled":true,"containerId":"GTM-5GGVG2WH","measurementId":"G-Z441ZV7L9S",
+    "pageLocation":"https://discoverindependents.co.uk/privacy/","pageTitle":"Privacy information",
+    "locationId":"none",
+    "businessId":null
+  }</script>
+  <script src="/assets/analytics.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,7 +47,7 @@
     <nav aria-label="Main navigation">
       <a href="/#first-town">Explore</a>
       <a href="/about/">About</a>
-      <a class="nav-suggestion" href="/contact/">Suggest a business</a>
+      <a class="nav-suggestion" data-analytics-action="suggestion" href="/contact/">Suggest a business</a>
     </nav>
   </header>
   <main id="main" tabindex="-1"><article class="container prose-page">
@@ -50,17 +57,30 @@
   <h2>Visitor feedback</h2><p>Feedback is available through an external Google Form. This candidate does not automatically embed that form. Google may process information when you open the form or submit it, under its own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy information <span class="visually-hidden">(opens in a new tab)</span></a>.</p>
   <h2>Hosting and technical requests</h2><p>This public review version is hosted by Cloudflare. Cloudflare may process technical request data, including IP address and browser information, to deliver the site and support operations and security. The hosting configuration and operational-log retention still require confirmation before the full launch.</p>
   <h2>Search and location</h2><p>Search and filter state can appear in shareable URLs and browser history. A server or referrer may also receive URL information. Avoid putting personal information into search. This candidate does not request geolocation permission or resolve postcodes into nearest businesses.</p>
-  <h2>Analytics, advertising and device storage</h2><p>No analytics, advertising scripts or advertising cookies are enabled in this candidate. Search works in your browser without an account or persistent local-storage preference. Additional measurement, advertising and their consent arrangements require separate approval and an updated notice before activation.</p>
+  <h2>Optional analytics and your choice</h2>
+  <p>Google Analytics is available through Google Tag Manager only if you choose Accept analytics. Before acceptance, and if you reject, this site does not load Google analytics tags, set analytics cookies or send analytics requests, including cookieless pings. Both choices are available in the analytics panel.</p>
+  <p>If you accept, analytics measures page visits and a small set of directory actions, such as selecting a category or opening a business. Events use listing and category IDs, result-count ranges and search types. They do not include your search words, postcodes, email address, URL query strings or fragments, full outbound links or referrer details. Google still receives technical connection information, including your IP address, when a permitted request reaches its services. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s privacy information <span class="visually-hidden">(opens in a new tab)</span></a>.</p>
+  <p>The site stores only your analytics preference and the time you chose it in this browser’s local storage for up to 180 days; analytics remains off if there is no valid choice. If browser storage is unavailable, the choice applies to this page and you may be asked again. If you accept, Google Analytics may set first-party <code>_ga</code> and <code>_ga_…</code> cookies, normally lasting up to two years unless you delete them sooner or the provider configuration uses a shorter period.</p>
+  <p>The Google Analytics property is configured to retain user-level and event-level data for two months, with retention reset on new activity switched off. This is separate from cookie lifetimes. Standard aggregated reports may remain available beyond that period. Enhanced measurement, Google Signals, user-provided-data collection, advertising personalisation and granular location/device collection are switched off in this property.</p>
+  <p>Use Analytics choices in the footer to change your choice. Rejecting after acceptance stops future site analytics events, deletes this site’s Google Analytics cookies and reloads the page to unload its tags. If your browser cannot save a withdrawal, analytics is disabled for the current page and a message explains the limitation. Withdrawal does not erase information already received by Google. With JavaScript disabled, optional analytics stays off.</p>
+  <h2>Advertising and other storage</h2><p>No advertising tags, advertising cookies or registration are enabled. Search and filters work without analytics permission. Any later advertising or additional measurement requires separate approval and updated privacy information.</p>
   <h2>Your choices</h2><p>You can browse without registration, use the directory without submitting feedback and choose whether to send an email. Ask questions about personal information supplied in an enquiry or request a correction using the contact address above. The final operator must confirm its lawful bases, retention, processors and rights procedure before the full launch.</p>
 </article>
 </main>
   <footer class="site-footer container">
     <nav aria-label="Footer navigation">
       <a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSedYda8zfHdKll_BTI8QBj7o9Xx86jO32GnyeT_-n5ucp_q-w/viewform" target="_blank" rel="noopener noreferrer">Feedback <span class="visually-hidden">(opens in a new tab)</span></a>
+      <button type="button" id="analytics-choices" class="privacy-choice" hidden>Analytics choices</button>
+      <a data-analytics-action="feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSedYda8zfHdKll_BTI8QBj7o9Xx86jO32GnyeT_-n5ucp_q-w/viewform" target="_blank" rel="noopener noreferrer">Feedback <span class="visually-hidden">(opens in a new tab)</span></a>
     </nav>
     <p>Find something different. Support independent.</p>
     <p>Public review version. Listing information remains subject to editorial review.</p>
   </footer>
+  <section id="analytics-consent" class="consent-panel" aria-labelledby="consent-heading" hidden>
+    <div><h2 id="consent-heading" tabindex="-1">Your analytics choice</h2><p>With your permission, Google Analytics helps us understand how people use the directory. Optional analytics stay off until you accept. Your search terms and full outbound links are not sent.</p><p><a href="/privacy/">Read privacy information</a></p></div>
+    <div class="consent-actions"><button type="button" data-analytics-choice="accepted">Accept analytics</button><button type="button" data-analytics-choice="rejected">Reject analytics</button></div>
+    <p id="consent-current" class="small" role="status"></p>
+    <button type="button" id="analytics-close" class="privacy-choice" hidden>Close analytics choices</button>
+  </section>
 </body>
 </html>
