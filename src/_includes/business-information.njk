@@ -2,9 +2,9 @@
   <p>{{ business.description }}</p>
   {% if business.address %}<h3>Find the business</h3><p class="business-address">{{ business.address }}</p>{% endif %}
   <div class="business-actions">
-    {% if business.websiteUrl %}<a class="button" href="{{ business.websiteUrl }}" target="_blank" rel="noopener noreferrer">Visit website <span class="visually-hidden">for {{ business.name }} (opens in a new tab)</span></a>{% endif %}
-    {% if business.bookingUrl %}<a class="button" href="{{ business.bookingUrl }}" target="_blank" rel="noopener noreferrer">Book appointment <span class="visually-hidden">at {{ business.name }} (opens in a new tab)</span></a>{% endif %}
-    <a class="button button-secondary" href="{{ business.mapUrl }}" target="_blank" rel="noopener noreferrer">Find on Google Maps <span class="visually-hidden">— {{ business.name }} (opens in a new tab)</span></a>
+    {% if business.websiteUrl %}<a class="button" data-analytics-action="website" href="{{ business.websiteUrl }}" target="_blank" rel="noopener noreferrer">Visit website <span class="visually-hidden">for {{ business.name }} (opens in a new tab)</span></a>{% endif %}
+    {% if business.bookingUrl %}<a class="button" data-analytics-action="booking" href="{{ business.bookingUrl }}" target="_blank" rel="noopener noreferrer">Book appointment <span class="visually-hidden">at {{ business.name }} (opens in a new tab)</span></a>{% endif %}
+    <a class="button button-secondary" data-analytics-action="map" href="{{ business.mapUrl }}" target="_blank" rel="noopener noreferrer">Find on Google Maps <span class="visually-hidden">— {{ business.name }} (opens in a new tab)</span></a>
   </div>
   {% if business.supported %}
     <div class="evidence-note"><h3>Why independent?</h3><p>{{ business.evidenceText }}</p><p class="small">{{ business.verificationLabel }}</p><p class="small">This is the evidence recorded in the source listing, rather than a new verification of the business today.</p></div>
@@ -22,5 +22,5 @@
     </dl>
     {% if business.sources.length %}<ul class="source-links">{% for source in business.sources %}<li><a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.label }} <span class="visually-hidden">(opens in a new tab)</span></a></li>{% endfor %}</ul>{% endif %}
   </details>
-  <p class="correction-link"><a href="{{ business.enquiryUrl }}">Suggest a correction for {{ business.name }}</a></p>
+  <p class="correction-link"><a data-analytics-action="correction" href="{{ business.enquiryUrl }}">Suggest a correction for {{ business.name }}</a></p>
 </div>

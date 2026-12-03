@@ -60,9 +60,9 @@ test('unknown state is recoverable and markup-looking queries stay inert',async(
  await page.getByLabel('Search this town').fill('<img src=x onerror=alert(1)>');
  await expect(page.locator('#empty-state')).toBeVisible();expect(errors).toEqual([]);
 });
-test('all 42 records and useful actions remain browsable with JavaScript disabled',async({browser})=>{
+test('all 42 records and useful actions remain browsable with JavaScript disabled',async({browser,baseURL})=>{
  const context=await browser.newContext({javaScriptEnabled:false});
- const page=await context.newPage();await page.goto('http://127.0.0.1:4173/bishops-stortford/');
+ const page=await context.newPage();await page.goto(baseURL+'/bishops-stortford/');
  await expect(page.locator('[data-business-id]:visible')).toHaveCount(42);
  await page.getByText('About Coffee Lab',{exact:true}).click();
  await expect(page.locator('[data-business-id="3"] .business-disclosure')).toHaveAttribute('open','');

@@ -1,4 +1,4 @@
-import { filterBusinesses, parseState, stateToSearch } from './discovery.mjs';
+import { filterBusinesses, parseState, stateToSearch, isPostcodeQuery } from './discovery.mjs';
 
 const directory = document.querySelector('[data-directory]');
 if (directory) {
@@ -28,6 +28,8 @@ if (directory) {
     let matched = [];
     let editingSearch = false;
 
+    const track = (name, params) => window.DIAnalytics?.track(name, params);
+    const searchMetrics = () => ({resultCount:matched.length,searchType:!state.q ? 'empty' : isPostcodeQuery(state.q) ? 'postcode' : 'keyword'});
     const selectedRadio = name => form.querySelector('input[name="' + name + '"]:checked')?.value || 'all';
     const setRadio = (name, value) => {
       for (const input of form.querySelectorAll('input[name="' + name + '"]')) input.checked = input.value === value;
@@ -134,18 +136,20 @@ if (directory) {
     for (const chip of form.querySelectorAll('[data-category]')) {
       const id = chip.dataset.category;
       if (id !== 'all' && !rows.some(row => row.categoryIds.includes(id))) chip.hidden = true;
-      chip.addEventListener('click', () => { category.value = id; apply('push'); });
+      chip.addEventListener('click', () => { category.value = id; apply('push'); track('category_select', {categoryId:state.category}); if (!matched.length) track('no_results', searchMetrics()); });
     }
     form.addEventListener('submit', event => {
       event.preventDefault();
       const filters = document.getElementById('more-filters');
       const fromFilters = filters.contains(document.activeElement);
       apply('push');
+      track('search_submit', searchMetrics());
+      if (!matched.length) track('no_results', searchMetrics());
       filters.open = false;
       if (fromFilters) document.getElementById('results-heading').focus();
     });
     search.addEventListener('input', () => apply('replace'));
-    category.addEventListener('change', () => apply('push'));
+    category.addEventListener('change', () => { apply('push'); track('category_select', {categoryId:state.category}); if (!matched.length) track('no_results', searchMetrics()); });
     for (const radio of form.querySelectorAll('input[type=radio]')) radio.addEventListener('change', () => apply('push'));
     for (const button of document.querySelectorAll('[data-clear-filters]')) button.addEventListener('click', clearFilters);
     more.addEventListener('click', () => {

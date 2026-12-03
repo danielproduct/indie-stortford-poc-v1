@@ -1,8 +1,8 @@
 # Discover Independents
 
-Phase 2 public review candidate, 27 November 2026. Approved direction: **B - Street stories**. The national homepage introduces the brand; the secondary directory is at `/bishops-stortford/`. Bishop's Stortford is the only launch-market target.
+Phase 2 public review, live 3 December 2026. Approved direction: **B - Street stories**. The national homepage introduces the brand; the secondary directory is at `/bishops-stortford/`. Bishop's Stortford is the only launch-market target.
 
-Daniel explicitly authorized deployment of the public review version to https://discoverindependents.co.uk on 27 November 2026. This checkout prepares that artifact; this note does not claim deployment has occurred. Owner UAT, editorial approval, operator/privacy completion and the full release remain separate. Keep review mode, noindex, all 42 record review decisions and disabled analytics/advertising until separately approved. Do not push this branch while connected hosting can publish it automatically.
+The public review is live at https://discoverindependents.co.uk. Cloudflare deployed production commit d1de84e095ba1a0b65fe7f81ed1db548603364b3 successfully on 3 December 2026 at 16:14:34 UTC. Consent-controlled analytics uses published GTM version 3 and the configured GA4 stream. Owner UAT, editorial approval, operator/privacy completion and the full release remain separate. Review mode, noindex and all 42 record review decisions remain in place; advertising remains disabled. Connected-branch pushes can publish automatically and require the reviewed release procedure.
 
 ## Run locally
 
@@ -33,7 +33,7 @@ Build preparation reads the editable JSON and generates `src/_data/directory.jso
 
 The original root index.html/about.html/privacy.html remain unchanged as source history. Eleventy takes input only from `src/`. **Only `dist/` is a public site artifact.** Do not publish the repository root, audit reports, preservation exports, tests or handover files.
 
-Read [Data and content](docs/DATA.md), [QA and acceptance](docs/QA.md) and [Release preparation](docs/RELEASE.md). The earlier commercial-launch document is retained as dated history; its root-output/Pages proposal is superseded by the Phase 2 build boundary here. Cloudflare public review hosting is the authorized target; confirm actual deployment and domain behavior independently after upload.
+Read [Data and content](docs/DATA.md), [QA and acceptance](docs/QA.md) and [Release preparation](docs/RELEASE.md). The earlier commercial-launch document is retained as dated history; its root-output/Pages proposal is superseded by the Phase 2 build boundary here. Cloudflare public review hosting is live; local and hosted real-provider acceptance are recorded in the analytics contract.
 
 ## Commands
 
@@ -48,4 +48,4 @@ Read [Data and content](docs/DATA.md), [QA and acceptance](docs/QA.md) and [Rele
 | node scripts/capture-review.mjs | Additional local rendered-state evidence |
 | node scripts/audit-performance.mjs | Windows/Chrome local Lighthouse evidence |
 
-No deploy script, paid service, database, registration, ad stack or telemetry is introduced.
+Consent-controlled analytics is live from 3 December 2026: see [the consent and GTM/GA4 contract](docs/ANALYTICS.md). Both analytics flags are enabled with verified Google IDs. Local real-provider acceptance passed 28 checks and hosted acceptance passed 36 checks, including real Google 204 collection responses. GA4 Realtime dashboard confirmation remains NOT VERIFIED because the Chrome CDP connection failed during the follow-up check. Advertising remains disabled. No deploy script, paid service, database or registration is introduced.

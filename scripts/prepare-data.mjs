@@ -1,8 +1,10 @@
 import fs from 'node:fs';
 import { validateDirectory } from '../lib/data-contract.mjs';
+import { validateAnalytics } from '../lib/analytics-contract.mjs';
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),'utf8'));
 const baseline=read('../data/preservation-baseline.json');
 const site=read('../data/site.json');
+validateAnalytics(read('../data/analytics.json'),site);
 const locations=read('../data/locations.json');
 const categories=read('../data/categories.json');
 const records=read('../data/businesses.json');
