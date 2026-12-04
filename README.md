@@ -49,3 +49,7 @@ Read [Data and content](docs/DATA.md), [QA and acceptance](docs/QA.md) and [Rele
 | node scripts/audit-performance.mjs | Windows/Chrome local Lighthouse evidence |
 
 Consent-controlled analytics is live from 3 December 2026: see [the consent and GTM/GA4 contract](docs/ANALYTICS.md). Both analytics flags are enabled with verified Google IDs. Local real-provider acceptance passed 28 checks and hosted acceptance passed 36 checks, including real Google 204 collection responses. GA4 Realtime dashboard confirmation remains NOT VERIFIED because the Chrome CDP connection failed during the follow-up check. Advertising remains disabled. No deploy script, paid service, database or registration is introduced.
+
+## Approved SEO implementation candidate
+
+Local feature/seo-ai-search adds national business routes and one publication/index policy while preserving review noindex and all 42 visible records. See docs/SEO.md for policy, isolated fixtures, slug registry, verification and outstanding release gates. Production is unchanged.

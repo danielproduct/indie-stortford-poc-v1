@@ -12,9 +12,9 @@
   "scripts": {
     "data:prepare": "node scripts/prepare-data.mjs",
     "validate": "node scripts/validate.mjs",
-    "build": "npm run data:prepare && npm run validate && eleventy",
+    "build": "npm run data:prepare && npm run validate && node scripts/clean-output.mjs && eleventy",
     "test": "node --test tests/*.test.mjs",
-    "test:browser": "playwright test",
+    "test:browser": "node scripts/verify-release-fixture.mjs && playwright test",
     "serve": "node scripts/serve.mjs",
     "start": "npm run build && npm run serve",
     "check": "npm run build && npm test",

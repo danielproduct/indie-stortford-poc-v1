@@ -1,0 +1,15 @@
+---
+layout: base.njk
+pagination:
+  data: directory.categoryCollections
+  size: 1
+  alias: categoryPage
+permalink: "{{ categoryPage.path }}"
+---
+<article class="container prose-page">
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/{{ categoryPage.location.slug }}/">{{ categoryPage.location.name }}</a><span aria-hidden="true">/</span><span>{{ categoryPage.title }}</span></nav>
+<h1>{{ categoryPage.title }}</h1><p>{{ categoryPage.description }}</p><p>{{ categoryPage.editorialContext }}</p>
+<h2>Places in this selection</h2>
+{% for business in categoryPage.businesses %}<section><h3>{% if business.profileEligible %}<a href="{{ business.profileUrl }}">{{ business.name }}</a>{% else %}<a href="{{ business.locationUrl }}#business-{{ business.id }}">{{ business.name }}</a>{% endif %}</h3><p>{{ business.description }}</p></section>{% endfor %}
+<p><a href="/{{ categoryPage.location.slug }}/">Explore the full {{ categoryPage.location.name }} directory</a></p>
+</article>

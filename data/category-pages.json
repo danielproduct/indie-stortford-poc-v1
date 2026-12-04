@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cafes",
+    "slug": "cafes",
+    "locationId": "bishops-stortford",
+    "publicationStatus": "draft",
+    "publicationApprovedAt": null,
+    "meaningfulContentApproved": false,
+    "title": null,
+    "description": null,
+    "editorialContext": null,
+    "businessIds": []
+  },
+  {
+    "id": "barbers",
+    "slug": "barbers",
+    "locationId": "bishops-stortford",
+    "publicationStatus": "draft",
+    "publicationApprovedAt": null,
+    "meaningfulContentApproved": false,
+    "title": null,
+    "description": null,
+    "editorialContext": null,
+    "businessIds": []
+  }
+]

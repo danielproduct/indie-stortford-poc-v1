@@ -15,7 +15,7 @@
  let loaded = false;
  let returnFocus = null;
  const close = document.getElementById('analytics-close');
- const knownPaths = new Set(['/','/about/','/privacy/','/contact/','/404.html','/bishops-stortford/','/bishops-stortford/businesses/the-gents-barber-club/','/bishops-stortford/businesses/fin-and-fur/']);
+ const knownPaths = new Set(Array.isArray(config.allowedPaths) ? config.allowedPaths : []);
  const bucket = count => count === 0 ? '0' : count <= 5 ? '1-5' : count <= 20 ? '6-20' : '21+';
  // Static build context is used instead of the visitor's URL, title or referrer.
  const page = {

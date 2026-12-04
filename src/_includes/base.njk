@@ -5,44 +5,32 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{{ title }}{% if title != directory.site.name %} | {{ directory.site.name }}{% endif %}</title>
   <meta name="description" content="{{ description | default('Discover independent businesses. Find something different. Support independent.') }}">
-  <meta name="robots" content="{{ directory.site.robots | default('noindex, nofollow') }}">
-  {% if directory.site.baseUrl %}<link rel="canonical" href="{{ directory.site.baseUrl }}{{ page.url }}">{% endif %}
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {"@type":"Organization","@id":{{ (directory.site.baseUrl ~ '/#organization') | json | safe }},"name":{{ directory.site.name | json | safe }},"url":{{ (directory.site.baseUrl ~ '/') | json | safe }}},
-      {"@type":"WebSite","@id":{{ (directory.site.baseUrl ~ '/#website') | json | safe }},"name":{{ directory.site.name | json | safe }},"url":{{ (directory.site.baseUrl ~ '/') | json | safe }}}
-      {% if page.url != '/' %},
-      {"@type":"BreadcrumbList","itemListElement":[
-        {"@type":"ListItem","position":1,"name":"Home","item":{{ (directory.site.baseUrl ~ '/') | json | safe }}}
-        {% if business %},
-        {"@type":"ListItem","position":2,"name":{{ business.locationName | json | safe }},"item":{{ (directory.site.baseUrl ~ business.locationUrl) | json | safe }}},
-        {"@type":"ListItem","position":3,"name":{{ business.name | json | safe }},"item":{{ (directory.site.baseUrl ~ page.url) | json | safe }}}
-        {% else %},
-        {"@type":"ListItem","position":2,"name":{{ title | json | safe }},"item":{{ (directory.site.baseUrl ~ page.url) | json | safe }}}
-        {% endif %}
-      ]}
-      {% endif %}
-      {% if isDirectory %},
-      {"@type":"ItemList","name":{{ ('Independent places in ' ~ location.name) | json | safe }},"itemListElement":[
-        {% for record in location.businesses %}{"@type":"ListItem","position":{{ loop.index }},"name":{{ record.name | json | safe }},"url":{% if record.profileEligible %}{{ (directory.site.baseUrl ~ record.profileUrl) | json | safe }}{% else %}{{ (directory.site.baseUrl ~ '/' ~ location.slug ~ '/#business-' ~ record.id) | json | safe }}{% endif %}}{% if not loop.last %},{% endif %}{% endfor %}
-      ]}
-      {% endif %}
-    ]
-  }
-  </script>
+  <meta name="robots" content="{{ seo.robots }}">
+  {% if seo.canonical %}<link rel="canonical" href="{{ seo.canonical }}">{% endif %}
+  <meta property="og:title" content="{{ title }}{% if title != directory.site.name %} | {{ directory.site.name }}{% endif %}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ directory.site.name }}">
+  <meta property="og:locale" content="en_GB">
+  {% if seo.canonical %}<meta property="og:url" content="{{ seo.canonical }}">{% endif %}
+  <meta property="og:image" content="{{ directory.site.baseUrl }}/assets/social-card.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Discover Independents. Find something different. Support independent.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{{ {directory:directory,business:business,location:location,categoryPage:categoryPage,page:page,title:title,description:description,isDirectory:isDirectory} | structuredData | json | safe }}</script>
 
   <meta name="theme-color" content="#4B327B">
   <link rel="icon" href="/assets/brand-mark.svg" type="image/svg+xml">
   {% if isDirectory %}<script src="/assets/enhance.js"></script>{% endif %}
   <link rel="stylesheet" href="/assets/site.css">
-  {% if isDirectory %}<link rel="stylesheet" href="/assets/map-positions.css">{% endif %}
+  {% if isDirectory %}<link rel="stylesheet" href="/assets/map-positions.css" media="(min-width: 701px)">{% endif %}
   {% if isDirectory %}<script src="/assets/site.js" type="module"></script>{% endif %}
   <script id="analytics-config" type="application/json">{
     "enabled":{{ analytics.enabled | json | safe }},"containerId":{{ analytics.containerId | json | safe }},"measurementId":{{ analytics.measurementId | json | safe }},
+    "allowedPaths":{{ directory.analyticsPaths | json | safe }},
     "pageLocation":{{ (directory.site.baseUrl ~ page.url) | json | safe }},"pageTitle":{{ title | json | safe }},
-    "locationId":{% if location %}{{ location.id | json | safe }}{% elif business %}{{ business.locationId | json | safe }}{% else %}"none"{% endif %},
+    "locationId":{% if categoryPage %}{{ categoryPage.locationId | json | safe }}{% elif location %}{{ location.id | json | safe }}{% elif business %}{{ business.locationId | json | safe }}{% else %}"none"{% endif %},
     "businessId":{% if business %}{{ business.id | json | safe }}{% else %}null{% endif %}
   }</script>
   <script src="/assets/analytics.js" defer></script>

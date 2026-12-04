@@ -1,0 +1,15 @@
+{
+  "status": "RELEASE-ONLY CANDIDATE - NOT APPLIED - HOSTED AFTER-STATE NOT VERIFIED",
+  "phase": "http_response_headers_transform",
+  "expression": "(http.host eq \"discoverindependents.co.uk\" and http.request.uri.path eq \"/bishops-stortford/\" and http.request.uri.query ne \"\")",
+  "action": "rewrite",
+  "enabled": false,
+  "action_parameters": {
+    "headers": {
+      "X-Robots-Tag": {
+        "operation": "set",
+        "value": "noindex"
+      }
+    }
+  }
+}

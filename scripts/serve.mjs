@@ -8,14 +8,17 @@ const port=Number(process.env.PORT || 4173);
 if(!Number.isInteger(port)||port<1024||port>65535)throw new Error('Invalid local port');
 const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.txt':'text/plain; charset=utf-8','.xml':'application/xml; charset=utf-8','.png':'image/png'};
 const headers=Object.fromEntries(fs.readFileSync(path.join(root,'_headers'),'utf8').split('\n').filter(line=>/^\s+\S[^:]+:/.test(line)).map(line=>{const i=line.indexOf(':');return [line.slice(0,i).trim(),line.slice(i+1).trim()];}));
+const redirects=fs.readFileSync(path.join(root,'_redirects'),'utf8').split('\n').map(line=>line.trim().split(/\s+/)).filter(parts=>parts.length===3);
 const server=http.createServer((req,res)=>{
  for(const [name,value] of Object.entries(headers))res.setHeader(name,value);
  res.setHeader('Cache-Control','no-store');
  if(!['GET','HEAD'].includes(req.method)){res.writeHead(405,{Allow:'GET, HEAD'});return res.end();}
  let url,pathname;
  try{url=new URL(req.url,'http://127.0.0.1:'+port);pathname=decodeURIComponent(url.pathname);}catch{res.writeHead(400);return res.end('Invalid URL');}
+ const alias=redirects.find(([from])=>from===pathname || from.endsWith('/') && from.slice(0,-1)===pathname);
+ if(alias){res.writeHead(Number(alias[2]),{Location:alias[1]+url.search});return res.end();}
  if(pathname.includes('\\')||pathname.includes('\0')){res.writeHead(400);return res.end('Invalid path');}
- if(pathname.startsWith('/.') || pathname==='/_headers'){res.writeHead(404);return res.end('Not found');}
+ if(pathname.startsWith('/.') || ['/_headers','/_redirects'].includes(pathname)){res.writeHead(404);return res.end('Not found');}
  if(pathname.endsWith('.html') && !['/404.html','/index.html'].includes(pathname)){
   const target=pathname.slice(0,-5)+'/';
   if(fs.existsSync(path.join(root,target,'index.html'))){res.writeHead(308,{Location:target+url.search});return res.end();}

@@ -4,7 +4,7 @@ The preservation source is feature/on-site-feedback at **2a65425a498be4bf68d3be2
 
 ## Review candidate versus publication
 
-Every record remains visible in the isolated candidate, with publicationStatus=review and candidateIncluded=true. No publicationApprovedAt is inferred. Site mode=review, local canonicals, noindex/nofollow and robots disallow are intentional. These are indexing controls, not private-hosting access controls.
+Every record remains visible in the isolated candidate, with publicationStatus=review and candidateIncluded=true. No publicationApprovedAt is inferred. Site mode=review, canonical public-domain URLs, noindex/nofollow and robots disallow are intentional. These are indexing controls, not private-hosting access controls.
 
 A build date is not a review date. All coordinates remain null. Original schematic x/y is retained only for the clearly labelled, non-geographic map. Google Maps actions are honest name/town searches where no established address exists.
 

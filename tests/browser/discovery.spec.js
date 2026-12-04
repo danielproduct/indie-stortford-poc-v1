@@ -44,10 +44,10 @@ test('direct URLs, native details, profile links and preserved actions work',asy
  await expect(page.locator('#result-count')).toHaveText('1 place');
  await page.getByText('About Coffee Lab',{exact:true}).click();
  await expect(page.locator('[data-business-id="3"] .business-disclosure')).toHaveAttribute('open','');
- await page.goto('/bishops-stortford/businesses/the-gents-barber-club/');
+ await page.goto('/business/the-gents-barber-club/');
  await expect(page.getByRole('heading',{level:1})).toHaveText("The Gent's Barber Club");
  await expect(page.getByRole('link',{name:/Book appointment/})).toHaveAttribute('href',/booksy.com/);
- await page.goto('/bishops-stortford/businesses/fin-and-fur/');
+ await page.goto('/business/fin-and-fur/');
  await expect(page.locator('.business-address')).toContainText('CM23 5RG');
  await expect(page.getByRole('link',{name:/Visit website/})).toHaveAttribute('href','https://www.finnfur.co.uk/');
  await expect(page.getByRole('link',{name:'Suggest a correction by email',exact:true})).toHaveAttribute('href',/mailto:danielthenews@gmail.com\?subject=.*Fin/);
@@ -86,7 +86,7 @@ test('routing, source isolation, headers and outbound-only feedback are safe',as
 });
 test('representative pages have no automated WCAG A/AA findings',async({page})=>{
  const findings=[];
- for(const url of ['/','/bishops-stortford/','/bishops-stortford/businesses/fin-and-fur/','/contact/','/privacy/']){
+ for(const url of ['/','/bishops-stortford/','/business/fin-and-fur/','/contact/','/privacy/']){
   await page.goto(url);
   const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();
   if(result.violations.length)findings.push({url,violations:result.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))});
@@ -96,7 +96,7 @@ test('representative pages have no automated WCAG A/AA findings',async({page})=>
 for(const width of [320,390,768,1440]){
  test('responsive '+width+'px screenshots and overflow checks',async({page})=>{
   await page.setViewportSize({width,height:900});
-  const shots=[['home','/'],['town','/bishops-stortford/'],['fin-and-fur','/bishops-stortford/businesses/fin-and-fur/']];
+  const shots=[['home','/'],['town','/bishops-stortford/'],['fin-and-fur','/business/fin-and-fur/']];
   for(const[name,url]of shots){
    await page.goto(url);await page.evaluate(()=>document.fonts.ready);
    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

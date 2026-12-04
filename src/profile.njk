@@ -5,9 +5,6 @@ pagination:
   size: 1
   alias: business
 permalink: "{{ business.profileUrl }}"
-eleventyComputed:
-  title: "{{ business.name }} in {{ business.locationName }}"
-  description: "{{ business.description }}"
 ---
 <div class="container profile-page" data-profile-business-id="{{ business.id }}">
   <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="{{ business.locationUrl }}">{{ business.locationName }}</a><span aria-hidden="true">/</span><span>{{ business.name }}</span></nav>

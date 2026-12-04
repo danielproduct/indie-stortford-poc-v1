@@ -5,7 +5,7 @@ const baseURL='http://127.0.0.1:'+port;
 export default defineConfig({
  testDir:'./tests/browser',timeout:30000,fullyParallel:false,workers:1,
  reporter:[['list'],['json',{outputFile:'.qa/browser-results.json'}]],
- use:{baseURL,headless:true,channel:process.env.CI?undefined:'chrome',trace:'retain-on-failure'},
+ use:{baseURL,headless:true,trace:'retain-on-failure'},
  webServer:{command:'node scripts/serve.mjs',url:baseURL,reuseExistingServer:false,timeout:15000},
  outputDir:'.qa/browser-artifacts'
 });

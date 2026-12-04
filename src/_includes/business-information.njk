@@ -1,15 +1,16 @@
 <div class="business-information">
+  {% if business.profileUrl == page.url %}<dl class="record-facts"><div><dt>Locality</dt><dd>{{ business.locationName }}</dd></div><div><dt>Category</dt><dd>{{ business.category }}</dd></div>{% if business.lastReviewedAt %}<div><dt>Business details checked</dt><dd>{{ business.lastReviewedAt }}</dd></div>{% endif %}</dl>{% endif %}
   <p>{{ business.description }}</p>
-  {% if business.address %}<h3>Find the business</h3><p class="business-address">{{ business.address }}</p>{% endif %}
+  {% if business.address %}<{% if business.profileUrl == page.url %}h2{% else %}h3{% endif %}>Find the business</{% if business.profileUrl == page.url %}h2{% else %}h3{% endif %}><p class="business-address">{{ business.address }}</p>{% endif %}
   <div class="business-actions">
     {% if business.websiteUrl %}<a class="button" data-analytics-action="website" href="{{ business.websiteUrl }}" target="_blank" rel="noopener noreferrer">Visit website <span class="visually-hidden">for {{ business.name }} (opens in a new tab)</span></a>{% endif %}
     {% if business.bookingUrl %}<a class="button" data-analytics-action="booking" href="{{ business.bookingUrl }}" target="_blank" rel="noopener noreferrer">Book appointment <span class="visually-hidden">at {{ business.name }} (opens in a new tab)</span></a>{% endif %}
     <a class="button button-secondary" data-analytics-action="map" href="{{ business.mapUrl }}" target="_blank" rel="noopener noreferrer">Find on Google Maps <span class="visually-hidden">— {{ business.name }} (opens in a new tab)</span></a>
   </div>
   {% if business.supported %}
-    <div class="evidence-note"><h3>Why independent?</h3><p>{{ business.evidenceText }}</p><p class="small">{{ business.verificationLabel }}</p><p class="small">This is the evidence recorded in the source listing, rather than a new verification of the business today.</p></div>
+    <div class="evidence-note"><{% if business.profileUrl == page.url %}h2{% else %}h3{% endif %}>Why independent?</{% if business.profileUrl == page.url %}h2{% else %}h3{% endif %}><p>{{ business.evidenceText }}</p><p class="small">{{ business.verificationLabel }}</p><p class="small">This is the evidence recorded in the source listing, rather than a new verification of the business today.</p></div>
   {% else %}
-    <div class="evidence-note"><h3>Independence information</h3><p>The source listing records this business as {{ business.classification }}.</p><p class="small">Its original evidence note repeats the business description. A separately linked ownership reference was not included in that record. The claim has not been rechecked for this release.</p></div>
+    <div class="evidence-note"><{% if business.profileUrl == page.url %}h2{% else %}h3{% endif %}>Independence information</{% if business.profileUrl == page.url %}h2{% else %}h3{% endif %}><p>The source listing records this business as {{ business.classification }}.</p><p class="small">Its original evidence note repeats the business description. A separately linked ownership reference was not included in that record. The claim has not been rechecked for this release.</p></div>
   {% endif %}
   <details class="source-record">
     <summary>View the original record and source information</summary>
