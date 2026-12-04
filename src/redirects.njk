@@ -3,5 +3,6 @@ permalink: /_redirects
 eleventyExcludeFromCollections: true
 ---
 {% for alias in directory.redirects %}{{ alias.from }} {{ alias.to }} {{ alias.status }}
+{{ alias.from.slice(0, -1) }} {{ alias.to }} {{ alias.status }}
 {{ alias.from }}index.html {{ alias.to }} {{ alias.status }}
 {% endfor %}

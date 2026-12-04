@@ -22,9 +22,9 @@ test('all review pages have accurate unique DOM metadata and shareable brand PNG
  const sitemap=await request.get('/sitemap.xml');expect(await sitemap.text()).not.toContain('<loc>');
 });
 test('old profile links permanently redirect once and preserve query functionality',async({request})=>{
- for(const slug of ['the-gents-barber-club','fin-and-fur'])for(const suffix of ['/','/?utm_source=legacy','/index.html']){
-  const response=await request.get('/bishops-stortford/businesses/'+slug+suffix,{maxRedirects:0});expect(response.status()).toBe(301);expect(response.headers().location).toBe('/business/'+slug+'/'+(suffix.includes('?')?'?utm_source=legacy':''));
-  const target=await request.get(response.headers().location,{maxRedirects:0});expect(target.status()).toBe(200);
+ for(const slug of ['the-gents-barber-club','fin-and-fur'])for(const suffix of ['','?utm_source=legacy','/','/?utm_source=legacy','/index.html','/index.html?utm_source=legacy'])for(const method of ['GET','HEAD']){
+  const response=await request.fetch('/bishops-stortford/businesses/'+slug+suffix,{method,maxRedirects:0});expect(response.status()).toBe(301);expect(response.headers().location).toBe('/business/'+slug+'/'+(suffix.includes('?')?'?utm_source=legacy':''));
+  const target=await request.fetch(response.headers().location,{method,maxRedirects:0});expect(target.status()).toBe(200);
  }
  for(const route of ['/business/unknown/','/harlow/','/bury-st-edmunds/','/bishops-stortford/cafes/','/bishops-stortford/barbers/']){const response=await request.get(route);expect(response.status()).toBe(404);expect(await response.text()).not.toContain('rel="canonical"');}
  const query=await request.get('/bishops-stortford/?q=coffee');expect(query.headers()['x-robots-tag']).toBeUndefined(); // Edge candidate is deliberately NOT applied locally.

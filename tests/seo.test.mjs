@@ -59,6 +59,9 @@ test('national slug reservations survive later collisions and natural suffix col
 test('redirect manifest preserves old links with permanent aliases and no duplicate output',()=>{
  assert.equal(directory.redirects.length,2);
  const manifest=fs.readFileSync(new URL('../dist/_redirects',import.meta.url),'utf8');
+ const rules=manifest.trim().split(/\r?\n/).map(line=>line.trim().split(/\s+/));
+ assert.equal(rules.length,6);
+ for(const alias of directory.redirects)for(const from of [alias.from,alias.from.slice(0,-1),alias.from+'index.html'])assert.deepEqual(rules.find(rule=>rule[0]===from),[from,alias.to,'301']);
  for(const row of directory.profiles){assert.equal(row.profileUrl,'/business/'+row.slug+'/');assert.ok(manifest.includes(row.locationUrl+'businesses/'+row.slug+'/ '+row.profileUrl+' 301'));assert.equal(fs.existsSync(new URL('../dist'+row.locationUrl+'businesses/'+row.slug+'/index.html',import.meta.url)),false);}
 });
 test('category fixture renders crawlable facts, internal links and matching collection schema',()=>{
