@@ -1,12 +1,12 @@
 {
-  "sourceCommit": "46b03cfd5aaa8e998bb6a0fb7e0eefe644bbe607",
+  "sourceCommit": "9a95aa143f4bb688f696e23c37ffdb9bcc915d9c",
   "sourceBranch": "feature/seo-ai-search",
-  "sourceFingerprint": "f2a78add24b5949211ed284a4d1557ceaabd8186d2edc187c304cc1bbe0eb2e2",
-  "sourceArchiveSha256": "f941f6db1e5152a3e45751c2deec3f5a251f0ddaff4b8bd3cb4af0fb3c1bc635",
-  "sourceDelta": "Guarded SEO architecture, national business profiles and permanent legacy aliases, escaped metadata/social sharing, mobile usability fixes",
-  "previousProductionCommit": "d1de84e095ba1a0b65fe7f81ed1db548603364b3",
-  "rollbackVersion": "326ad6a3-bd93-432d-b45f-b722e1089c17",
-  "artifactFingerprint": "c1bde7e28fa90f7ff5f08d932d7f5c5c1e71cabc8baf459d797d58a21b75c5bf",
+  "sourceFingerprint": "6f1d5df7cce77c2368be0081782e4344268e29eb1e7d04b6e12060fb90228667",
+  "sourceArchiveSha256": "45c449a07ce9cd205da3729c0ffbeae2d125a8386b18ee9b25b75d40f8624f62",
+  "sourceDelta": "Reviewed SEO implementation plus explicit slashless legacy-profile aliases; only _redirects differs from first SEO deployment",
+  "previousProductionCommit": "3d0bcfe7c55ab7f034046aa64b947a793db3dbc8",
+  "rollbackVersion": "fa3959cf-7c8c-4e9b-938a-e45fc7c459b8",
+  "artifactFingerprint": "f49fd905ed7fc5b578ed377a329ee57fddcf642e3dab87f23d46f8d679026d35",
   "artifactFingerprintAlgorithm": "SHA256(JSON.stringify(path/sha256 entries sorted by path.localeCompare))",
   "publicFiles": 21,
   "runtimeFiles": 19,
@@ -22,7 +22,7 @@
   "profiles": 2,
   "publishedCategories": 0,
   "sitemapUrls": 0,
-  "acceptance": "24 contracts and33 browsers PASS; Raymond PASS including8 negative release builds blocked; Jony PASS WITH ISSUES; actual editorial release guard remains BLOCKED",
+  "acceptance": "24 contracts PASS; independent24GET/HEAD legacy alias checks PASS; all19runtime bodies and_headers unchanged; hosted UI/consent/real-provider evidence carries forward; final hosted alias retest pending",
   "authorisation": "Daniel explicitly requested deployment of these reviewed changes on4December2026",
   "scope": "Deploy reviewed noindex POC on existing domain; no release-mode change, DNS, query-transform rule or new paid service"
 }

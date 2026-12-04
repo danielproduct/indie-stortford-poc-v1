@@ -1,8 +1,8 @@
 {
-  "scope": "Exact reviewed REAL review artifact, not a synthetic release fixture",
-  "sourceCommit": "46b03cfd5aaa8e998bb6a0fb7e0eefe644bbe607",
-  "sourceFingerprint": "f2a78add24b5949211ed284a4d1557ceaabd8186d2edc187c304cc1bbe0eb2e2",
-  "artifactFingerprint": "c1bde7e28fa90f7ff5f08d932d7f5c5c1e71cabc8baf459d797d58a21b75c5bf",
+  "scope": "REAL review artifact with corrected legacy slashless301aliases",
+  "sourceCommit": "9a95aa143f4bb688f696e23c37ffdb9bcc915d9c",
+  "sourceFingerprint": "6f1d5df7cce77c2368be0081782e4344268e29eb1e7d04b6e12060fb90228667",
+  "artifactFingerprint": "f49fd905ed7fc5b578ed377a329ee57fddcf642e3dab87f23d46f8d679026d35",
   "fingerprintAlgorithm": "SHA256(JSON.stringify(path/sha256 entries sorted by path.localeCompare))",
   "files": [
     {
@@ -12,8 +12,8 @@
     },
     {
       "path": "_redirects",
-      "bytes": 340,
-      "sha256": "349c14aaaf3b69ea7a48659f8b74ff67b3bd0b0f13b3d78432bed9ca5915e907"
+      "bytes": 498,
+      "sha256": "5714a8c3386f9f4951dde074cc520399bd5b7b96b76fa2f1345ac62fe16cb5d3"
     },
     {
       "path": "404.html",
