@@ -1,0 +1,79 @@
+{
+  "schema": "Discover Independents proposed editorial listing — not published",
+  "id": 43,
+  "selection": {
+    "status": "owner-requested inclusion",
+    "requestedAt": "2026-12-08",
+    "preserveExistingIds": "1-42 unchanged"
+  },
+  "originalRequestUrl": "https://uniquehairdressing.com/",
+  "proposed": {
+    "name": "Unique Hairdressing & Male Barbering",
+    "category": "Hair / Beauty",
+    "secondaryCategories": [
+      "Barber"
+    ],
+    "classification": "Single local independent — proposed, pending editorial approval",
+    "description": "Independent, owner-managed hair salon and barbering business in Bishop's Stortford, offering haircuts, styling, colour services, treatments and men's barbering.",
+    "address": "14 Bridge Street, Bishop's Stortford, Hertfordshire, CM23 2JY",
+    "postcode": "CM23 2JY",
+    "websiteUrl": "https://uniquehairdressing.com/",
+    "bookingUrl": null,
+    "bookingNote": "Official site offers separate women's and men's booking links. Capture exact outbound targets by checking the current live links before publication.",
+    "mapDiscoveryUrl": "https://www.google.com/maps/search/?api=1&query=14%20Bridge%20Street%2C%20Bishop%27s%20Stortford%2C%20CM23%202JY",
+    "status": "editorial review",
+    "lastReviewedAt": null,
+    "publicationApprovedAt": null
+  },
+  "research": {
+    "actualCheckDate": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://uniquehairdressing.com/about/",
+        "type": "official website",
+        "supports": "Salon in Bishop's Stortford; identified as owned and managed by Michele and Anna Pelosi; types of styling, colour and treatment work."
+      },
+      {
+        "url": "https://uniquehairdressing.com/contact/",
+        "type": "official website",
+        "supports": "Visitor address: 14 Bridge Street, Bishop's Stortford, CM23 2JY."
+      },
+      {
+        "url": "https://uniquehairdressing.com/services/",
+        "type": "official website",
+        "supports": "Salon service categories."
+      },
+      {
+        "url": "https://uniquehairdressing.com/",
+        "type": "official website",
+        "supports": "Men's barbering and separate appointment links."
+      },
+      {
+        "url": "https://www.jacksonsquareshopping.co.uk/stores/unique-hairdressing/",
+        "type": "local retail venue",
+        "supports": "Independent additional business identification in town."
+      }
+    ],
+    "independenceFindings": "The official website says the business is owned and managed by Michele and Anna Pelosi. Evidence supports a provisional owner-managed local classification, but group ownership/franchise status has not been separately independently checked.",
+    "operatingStatus": "Business official site actively promotes bookings; not an on-site trading-status audit.",
+    "unresolvedQuestions": [
+      "Confirm exact outward booking URLs and their current function.",
+      "Confirm preferred public trading name and exact category taxonomy in current engineering source.",
+      "Optional: independently corroborate legal ownership and trading status prior to publication."
+    ],
+    "recommendation": "Add to selected set as ID43 and prepare directory card; do not mark published or override release guard until owner approves public copy."
+  },
+  "ownerDecision": {
+    "reviewDecision": null,
+    "publicationDecision": null,
+    "actualPublicationApprovalDate": null,
+    "approvedBy": null,
+    "conditions": []
+  },
+  "releaseRules": {
+    "doNotDeploy": true,
+    "doNotUnblockIndexing": true,
+    "doNotChangeProductionSettings": true,
+    "doNotModifyIds1To42": true
+  }
+}
