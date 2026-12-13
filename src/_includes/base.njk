@@ -24,7 +24,8 @@
   <link rel="icon" href="/assets/brand-mark.svg" type="image/svg+xml">
   {% if isDirectory %}<script src="/assets/enhance.js"></script>{% endif %}
   <link rel="stylesheet" href="/assets/site.css">
-  {% if isDirectory %}<link rel="stylesheet" href="/assets/map-positions.css" media="(min-width: 701px)">{% endif %}
+  {% if page.url == "/" and advertising.showTestPlacement %}<link rel="stylesheet" href="/assets/advertising.css">{% endif %}
+  {% if isDirectory and features.schematicMap %}<link rel="stylesheet" href="/assets/map-positions.css" media="(min-width: 701px)">{% endif %}
   {% if isDirectory %}<script src="/assets/site.js" type="module"></script>{% endif %}
   <script id="analytics-config" type="application/json">{
     "enabled":{{ analytics.enabled | json | safe }},"containerId":{{ analytics.containerId | json | safe }},"measurementId":{{ analytics.measurementId | json | safe }},

@@ -68,16 +68,18 @@ test('all 42 records and useful actions remain browsable with JavaScript disable
  await expect(page.locator('[data-business-id="3"] .business-disclosure')).toHaveAttribute('open','');
  await context.close();
 });
-test('schematic pins reveal the corresponding record without implying coordinates',async({page})=>{
+test('schematic map is hidden while every directory record remains available',async({page})=>{
  await page.goto('/bishops-stortford/');
- await page.getByText('Explore the schematic map',{exact:true}).click();
- await expect(page.locator('.schematic-disclosure')).toContainText('not geographic coordinates');
- await page.locator('[data-map-business-id="41"]').click();
- await expect(page.locator('[data-business-id="41"]')).toBeVisible();
- await expect(page.locator('[data-business-id="41"]')).toBeFocused();
+ await expect(page.locator('#schematic-disclosure,[data-map-business-id]')).toHaveCount(0);
+ await expect(page.locator('[data-business-id]')).toHaveCount(42);
+ await expect(page.locator('#result-count')).toHaveText('42 places');
+ await page.getByLabel('Search this town').fill('Coffee Lab');
+ await page.getByText('About Coffee Lab',{exact:true}).click();
+ await expect(page.getByRole('link',{name:/Find on Google Maps.*Coffee Lab/})).toHaveAttribute('href',/google/);
 });
+
 test('routing, source isolation, headers and outbound-only feedback are safe',async({page,request})=>{
- for(const url of ['/harlow/','/bury-st-edmunds/','/no-such-page','/data/preservation-baseline.json','/ads.txt'])expect((await request.get(url)).status()).toBe(404);
+ for(const url of ['/harlow/','/bury-st-edmunds/','/no-such-page','/data/preservation-baseline.json'])expect((await request.get(url)).status()).toBe(404);
  const response=await request.get('/about.html');expect(response.status()).toBe(200);expect(response.url()).toMatch(/\/about\/$/);
  const home=await request.get('/');expect(home.headers()['content-security-policy']).toContain("default-src 'self'");
  expect(home.headers()['x-content-type-options']).toBe('nosniff');

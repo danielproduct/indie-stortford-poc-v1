@@ -1,9 +1,11 @@
 import fs from 'node:fs';
 import {validateDirectory} from '../lib/data-contract.mjs';
 import {validateAnalytics} from '../lib/analytics-contract.mjs';
+import {validateAdvertising,validateFeatures} from '../lib/advertising-contract.mjs';
 import {buildDirectory} from '../lib/build-directory.mjs';
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),'utf8'));
 const site=read('../data/site.json');validateAnalytics(read('../data/analytics.json'),site);
+validateAdvertising(read('../data/advertising.json'),site);validateFeatures(read('../data/features.json'));
 const directory=buildDirectory({site,locations:read('../data/locations.json'),categories:read('../data/categories.json'),records:read('../data/businesses.json'),categoryPages:read('../data/category-pages.json'),profileSlugs:read('../data/profile-slugs.json')});
 validateDirectory(directory,read('../data/preservation-baseline.json'));
 fs.writeFileSync(new URL('../src/_data/directory.json',import.meta.url),JSON.stringify(directory,null,2)+'\n');

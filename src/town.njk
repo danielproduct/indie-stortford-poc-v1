@@ -48,6 +48,7 @@ isDirectory: true
     {% endfor %}
   </div>
   <div class="continuation js-only"><button id="show-more" type="button">Show more places</button></div>
+  {% if features.schematicMap %}
   <details class="schematic-disclosure js-only" id="schematic-disclosure">
     <summary>Explore the schematic map</summary>
     <p class="notice"><strong>Illustration only.</strong> Pin positions are schematic, not geographic coordinates. Use a business’s external map link to find it.</p>
@@ -56,6 +57,7 @@ isDirectory: true
       {% for business in location.businesses %}<button type="button" id="map-pin-{{ business.id }}" class="map-pin{% if business.legacy.conditional %} map-pin-conditional{% endif %}" data-map-business-id="{{ business.id }}" aria-label="{{ business.id }}: {{ business.name }} — show in directory">{{ business.id }}</button>{% endfor %}
     </div>
   </details>
+  {% endif %}
   <aside class="town-enquiry"><h2>Know a place we should include?</h2><p>Suggest a business, correct a detail or share a business story. Every enquiry is reviewed manually.</p><a class="button button-secondary" data-analytics-action="suggestion" href="{{ directory.site.enquiryUrl }}">Suggest a business or correct a listing</a><p class="small">If the email link does not work, write to <a href="mailto:{{ directory.site.email }}">{{ directory.site.email }}</a>.</p></aside>
 </div>
 <script type="application/json" id="directory-data">{{ location.clientIndex | json | safe }}</script>

@@ -29,20 +29,18 @@ test('old profile links permanently redirect once and preserve query functionali
  for(const route of ['/business/unknown/','/harlow/','/bury-st-edmunds/','/bishops-stortford/cafes/','/bishops-stortford/barbers/']){const response=await request.get(route);expect(response.status()).toBe(404);expect(await response.text()).not.toContain('rel="canonical"');}
  const query=await request.get('/bishops-stortford/?q=coffee');expect(query.headers()['x-robots-tag']).toBeUndefined(); // Edge candidate is deliberately NOT applied locally.
 });
-test('mobile hero action and schematic grid are accessible without overlap',async({page})=>{
+test('mobile hero and map-free directory are accessible without overlap',async({page})=>{
  for(const width of [320,390]){
-  await page.setViewportSize({width,height:900});await page.goto('/');const reject=page.getByRole('button',{name:'Reject analytics',exact:true});if(await reject.isVisible())await reject.click();
+  await page.setViewportSize({width,height:900});await page.goto('/');
+  const reject=page.getByRole('button',{name:'Reject analytics',exact:true});if(await reject.isVisible())await reject.click();
   const action=page.locator('.hero-town-action');await expect(action).toBeVisible();expect((await action.boundingBox()).y+(await action.boundingBox()).height).toBeLessThan(900);
-  await page.goto('/bishops-stortford/');await page.getByText('Explore the schematic map',{exact:true}).click();
+  await page.goto('/bishops-stortford/');await expect(page.locator('#schematic-disclosure,.map-pin')).toHaveCount(0);
   await expect(page.getByRole('group',{name:'Popular categories'})).toHaveCount(1);
-  const boxes=await page.locator('.map-pin').evaluateAll(nodes=>nodes.map(node=>{const r=node.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,text:node.textContent,label:node.getAttribute('aria-label')};}));expect(boxes).toHaveLength(42);
-  for(let i=0;i<boxes.length;i++){const a=boxes[i];expect(a.label).toContain(a.text);expect(a.w).toBeGreaterThanOrEqual(44);expect(a.h).toBeGreaterThanOrEqual(44);for(const b of boxes.slice(i+1))expect(a.x+a.w<=b.x || b.x+b.w<=a.x || a.y+a.h<=b.y || b.y+b.h<=a.y).toBe(true);}
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   const axe=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();expect(axe.violations).toEqual([]);
-  await page.locator('[data-map-business-id="42"]').click();await expect(page.locator('[data-business-id="42"]')).toBeFocused();
-  await page.screenshot({path:path.join(evidence,'town-grid-'+width+'.png'),fullPage:true});
  }
 });
+
 test('no JavaScript retains42 records and national profile facts',async({browser,baseURL})=>{
  const context=await browser.newContext({javaScriptEnabled:false});const page=await context.newPage();
  await page.route('**/*',route=>new URL(route.request().url()).hostname==='127.0.0.1'?route.continue():route.abort());
