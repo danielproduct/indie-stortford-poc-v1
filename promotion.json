@@ -1,11 +1,11 @@
 {
-  "sourceCommit": "f5709b6e1173836d4afb389130f8d32520ae443b",
-  "sourceBranch": "release/mvp-20261214",
-  "sourceArchiveSha256": "e2c3a34edbd3adfaf1a378ee71cda2717dfbd4bd9cfb198d7cbe370cb98f6976",
-  "sourceDelta": "Approved Bishop’s Stortford MVP, corrected business data and privacy notice. Advertising, schematic map and search indexing off.",
-  "previousProductionCommit": "8e5f7484f52bd8ab25fe710b9e3b1dff93f6ee6c",
-  "rollbackVersion": "415fc2bc-a3ee-4095-a84f-ed94de23435b",
-  "artifactFingerprint": "6bf81f89572afe255f057a39741090b81f6b6898801d45a2706ae83f7df3aee4",
+  "sourceCommit": "7facc247d885ed790fd43a0685b04674a43ac0fc",
+  "sourceBranch": "release/search-20261214",
+  "sourceArchiveSha256": "026920e0bf79070ddb7402bd6389801c2b4aba3daad060524519694d69252c4a",
+  "sourceDelta": "Enable search on the five canonical pages and publish sitemap. No directory, advertising or privacy changes.",
+  "previousProductionCommit": "55b51a4fcb0caa09ca8d5eb435632c4652f1a6bd",
+  "rollbackVersion": "30a824ca",
+  "artifactFingerprint": "e2523f0f22123c5088402ec75e80ae259cb1c13a6fe9d38e1b733ea5e46cd058",
   "artifactFingerprintAlgorithm": "SHA256(JSON.stringify(path/sha256 entries sorted by path.localeCompare))",
   "publicFiles": 22,
   "runtimeFiles": 20,
@@ -13,10 +13,10 @@
   "advertisingEnabled": false,
   "reviewMode": false,
   "operatorApproved": true,
-  "robots": "noindex, nofollow",
+  "robots": "index, follow for five pages",
   "businesses": 42,
   "profiles": 2,
   "publishedCategories": 0,
-  "sitemapUrls": 0,
-  "acceptance": "Production guard and 43 browser tests passed on the local static output. Site owner approved all four publication decisions and production release on 14 December 2026."
+  "sitemapUrls": 5,
+  "acceptance": "Owner approved indexing and Google and Bing sitemap submission. Release guard, 40 tests and search-specific checks passed."
 }

@@ -1,7 +1,7 @@
 {
-  "scope": "Approved production MVP, search indexing disabled",
-  "sourceCommit": "f5709b6e1173836d4afb389130f8d32520ae443b",
-  "artifactFingerprint": "6bf81f89572afe255f057a39741090b81f6b6898801d45a2706ae83f7df3aee4",
+  "scope": "Approved production MVP with search indexing",
+  "sourceCommit": "7facc247d885ed790fd43a0685b04674a43ac0fc",
+  "artifactFingerprint": "e2523f0f22123c5088402ec75e80ae259cb1c13a6fe9d38e1b733ea5e46cd058",
   "fingerprintAlgorithm": "SHA256(JSON.stringify(path/sha256 entries sorted by path.localeCompare))",
   "files": [
     {
@@ -21,8 +21,8 @@
     },
     {
       "path": "about/index.html",
-      "bytes": 6843,
-      "sha256": "857359918237f8d3c4cf6f2e5a5a3cacd5779baafd9ca94c95a967ea1e3156e2"
+      "bytes": 6839,
+      "sha256": "d7a57f0740a8e596552b822bbd050c7b42d89237002d4cc36180d673d8b847cc"
     },
     {
       "path": "assets/advertising.css",
@@ -76,18 +76,18 @@
     },
     {
       "path": "bishops-stortford/index.html",
-      "bytes": 119045,
-      "sha256": "013f95010e85dc8b27fda4e9f7735cddac10afdda87460b5dbf2fcb716b7d524"
+      "bytes": 119041,
+      "sha256": "eeb6ea83a578bbb23f006a886ddb1bdaab026c7db757d2f436ca5ec591065cb9"
     },
     {
       "path": "business/fin-and-fur/index.html",
-      "bytes": 10879,
-      "sha256": "296f763b33f7704a8b449f5eaf7a8b4ace04be34ebfa9e9f9f86ce8eba39e6e0"
+      "bytes": 10875,
+      "sha256": "efe451b076c61562077c6ce5832b98e28ac7a60fe3851be7a2a394e4c3088c91"
     },
     {
       "path": "business/the-gents-barber-club/index.html",
-      "bytes": 10987,
-      "sha256": "2cbd962d8a7a0350c8de67375e3d0ccad45af777033c48e5c12dfdc3c83715c9"
+      "bytes": 10983,
+      "sha256": "72d3dfd8af6782c77210ad0eb3957c85203afc521b14c4dd65f8a8d2391820d7"
     },
     {
       "path": "contact/index.html",
@@ -96,8 +96,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 7048,
-      "sha256": "4ccf5a51c47a400a3a0298cbe08b458daad96297a45148c1210a9408fcdf20f5"
+      "bytes": 7044,
+      "sha256": "1a6586595519e8bf851e4b7142865282b917236acfe5738d6ff5d138a5feed96"
     },
     {
       "path": "privacy/index.html",
@@ -106,13 +106,13 @@
     },
     {
       "path": "robots.txt",
-      "bytes": 26,
-      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+      "bytes": 452,
+      "sha256": "e0b7b88caa72981b277d9155a1c6ac4aff1c869ebe2a6526285ae540c4f198de"
     },
     {
       "path": "sitemap.xml",
-      "bytes": 113,
-      "sha256": "076bb8108c8fa8c65c5c4ff02611e78776ab13f65fec5269e101daa1019c50f8"
+      "bytes": 484,
+      "sha256": "281733c92a8034868c64482af55685b7656dac58b05275a92a58abdf0f17285d"
     }
   ]
 }
