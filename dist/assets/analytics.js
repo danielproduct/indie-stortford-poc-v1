@@ -16,6 +16,7 @@
  let returnFocus = null;
  const close = document.getElementById('analytics-close');
  const knownPaths = new Set(Array.isArray(config.allowedPaths) ? config.allowedPaths : []);
+ const knownBusinessIds = new Set(Array.isArray(config.allowedBusinessIds) ? config.allowedBusinessIds.filter(id=>Number.isInteger(id)&&id>0) : []);
  const bucket = count => count === 0 ? '0' : count <= 5 ? '1-5' : count <= 20 ? '6-20' : '21+';
  // Static build context is used instead of the visitor's URL, title or referrer.
  const page = {
@@ -27,11 +28,11 @@
   if (url.origin === 'https://discoverindependents.co.uk' && knownPaths.has(url.pathname) && location.pathname === url.pathname) page.di_page_location = url.origin + url.pathname;
  } catch { /* Invalid build context leaves analytics inactive. */ }
  function payload(name, params = {}) {
-  if (params.businessId !== undefined && (!Number.isInteger(params.businessId) || params.businessId < 1 || params.businessId > 42)) return null;
+  if (params.businessId !== undefined && !knownBusinessIds.has(params.businessId)) return null;
   if (params.categoryId !== undefined && !categories.has(params.categoryId)) return null;
   if (params.actionType !== undefined && !actions.has(params.actionType)) return null;
   if (params.searchType !== undefined && !['empty','keyword','postcode'].includes(params.searchType)) return null;
-  if (params.resultCount !== undefined && (!Number.isInteger(params.resultCount) || params.resultCount < 0 || params.resultCount > 42)) return null;
+  if (params.resultCount !== undefined && (!Number.isInteger(params.resultCount) || params.resultCount < 0 || params.resultCount > knownBusinessIds.size)) return null;
   return {
    event: 'di_event', di_event_name: name, ...page,
    di_business_id: params.businessId === undefined ? 'none' : String(params.businessId),

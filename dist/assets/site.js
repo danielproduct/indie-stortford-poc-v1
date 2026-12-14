@@ -87,7 +87,7 @@ if (directory) {
       }
       setText(counter, matched.length + (matched.length === 1 ? ' place' : ' places'));
       const visible = Math.min(visibleLimit, matched.length);
-      setText(showing, matched.length ? 'Showing ' + visible + ' of ' + matched.length + ' places' : 'No matching places');
+      setText(showing, matched.length ? 'Showing ' + visible + ' of ' + matched.length + (matched.length === 1 ? ' place' : ' places') : 'No matching places');
       setHidden(more, visible >= matched.length);
       setText(more, 'Show ' + Math.min(BATCH, Math.max(0, matched.length - visible)) + ' more places');
       setHidden(empty, matched.length !== 0);
@@ -126,7 +126,17 @@ if (directory) {
     }
     function revealHash() {
       const hash = window.location.hash.match(/^#business-(\d+)$/);
-      if (hash) revealCard(Number(hash[1]));
+      if (!hash) return;
+      const target = document.getElementById(hash[0].slice(1))?.closest('[data-business-id]');
+      if (!target) return;
+      const id = Number(target.dataset.businessId);
+      if (!matched.some(row => row.id === id)) {
+        state = parseState('');
+        restoreInputs();
+        render();
+        history.replaceState(null, '', location.pathname + hash[0]);
+      }
+      revealCard(id, true);
     }
 
     // Only offer categories with records; the full original data remains preserved.
