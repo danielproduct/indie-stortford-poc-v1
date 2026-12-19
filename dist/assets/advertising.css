@@ -1,0 +1,5 @@
+.advertising-placement{width:250px;max-width:100%;margin:3rem auto;clear:both}
+.advertising-label{margin:0 0 .5rem;color:var(--muted);font-size:.875rem;line-height:1.5}
+.advertising-reservation{width:250px;height:250px;margin:0;display:grid;place-items:center;box-sizing:border-box;padding:1rem;background:var(--surface);outline:1px solid var(--line);color:var(--muted);font-size:.875rem;text-align:center}
+@media(min-width:340px){.advertising-placement,.advertising-reservation{width:300px}}
+@media(min-width:800px){.advertising-placement,.advertising-reservation{width:728px}.advertising-reservation{height:90px}}

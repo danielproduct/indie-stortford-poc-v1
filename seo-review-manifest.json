@@ -1,0 +1,118 @@
+{
+  "scope": "Approved production MVP with search indexing",
+  "sourceCommit": "7facc247d885ed790fd43a0685b04674a43ac0fc",
+  "artifactFingerprint": "e2523f0f22123c5088402ec75e80ae259cb1c13a6fe9d38e1b733ea5e46cd058",
+  "fingerprintAlgorithm": "SHA256(JSON.stringify(path/sha256 entries sorted by path.localeCompare))",
+  "files": [
+    {
+      "path": "_headers",
+      "bytes": 522,
+      "sha256": "28cc23cbd53727a773aa27abf8195904c5a20716c6cc1fb36da07a65406cc3ba"
+    },
+    {
+      "path": "_redirects",
+      "bytes": 504,
+      "sha256": "a78695a6a6d26554a4f78aaf85532eca76211797bdabf0042b430d15f53cdf72"
+    },
+    {
+      "path": "404.html",
+      "bytes": 4401,
+      "sha256": "52570a47a4a46513866f89ddc432d8209d69cfcd4f8f0ee5c3069182a720039c"
+    },
+    {
+      "path": "about/index.html",
+      "bytes": 6839,
+      "sha256": "d7a57f0740a8e596552b822bbd050c7b42d89237002d4cc36180d673d8b847cc"
+    },
+    {
+      "path": "assets/advertising.css",
+      "bytes": 621,
+      "sha256": "a1430413f52cfa4c6c3e535ebcf44e89e5451ffb0cccd12ff65f0952d403a63b"
+    },
+    {
+      "path": "assets/analytics.js",
+      "bytes": 8830,
+      "sha256": "915f271372494fa63994eadb1d080981cc94961faa39c0c0364a3fbd580b2b5d"
+    },
+    {
+      "path": "assets/brand-mark.svg",
+      "bytes": 355,
+      "sha256": "ddad54b038af9201ed35a5eb5affd51a79bafe6fe6e0995539ccc06616e08b74"
+    },
+    {
+      "path": "assets/brand.svg",
+      "bytes": 740,
+      "sha256": "30723dc4f38019e0a55b5b187a0830fbdc3ac82d25802aa13f7e2380275e2ec7"
+    },
+    {
+      "path": "assets/discovery.mjs",
+      "bytes": 3819,
+      "sha256": "f40f357bb5fd494bf611f913262d9192b7b94bc0131ab11d5b4a536b7be61199"
+    },
+    {
+      "path": "assets/enhance.js",
+      "bytes": 321,
+      "sha256": "743213a15429424c930877f61df0d9cc56cbd6543239a5bd25660b3cedd6cd2e"
+    },
+    {
+      "path": "assets/map-positions.css",
+      "bytes": 1547,
+      "sha256": "c132418f5f68c97296562b6be40412bdd2723d92bb6481403ed90e3563104fbc"
+    },
+    {
+      "path": "assets/site.css",
+      "bytes": 16728,
+      "sha256": "edfe600252394f6cd67fcf2e6ad6a7c072c86bbf9fa91a5f5262818d6d216dd6"
+    },
+    {
+      "path": "assets/site.js",
+      "bytes": 9821,
+      "sha256": "ac40739af5e1ecc017a75185c37eeacc2670cd35cf30890de5dd77f53e9d3214"
+    },
+    {
+      "path": "assets/social-card.png",
+      "bytes": 26294,
+      "sha256": "fed2b42b9b5fff7cfa2be90def28150e61abd89f695655c49e14185de953f68c"
+    },
+    {
+      "path": "bishops-stortford/index.html",
+      "bytes": 119041,
+      "sha256": "eeb6ea83a578bbb23f006a886ddb1bdaab026c7db757d2f436ca5ec591065cb9"
+    },
+    {
+      "path": "business/fin-and-fur/index.html",
+      "bytes": 10875,
+      "sha256": "efe451b076c61562077c6ce5832b98e28ac7a60fe3851be7a2a394e4c3088c91"
+    },
+    {
+      "path": "business/the-gents-barber-club/index.html",
+      "bytes": 10983,
+      "sha256": "72d3dfd8af6782c77210ad0eb3957c85203afc521b14c4dd65f8a8d2391820d7"
+    },
+    {
+      "path": "contact/index.html",
+      "bytes": 7151,
+      "sha256": "51554f1a268422106deab925cd2f3be9d40836a85918deae1fdb136f7388505a"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7044,
+      "sha256": "1a6586595519e8bf851e4b7142865282b917236acfe5738d6ff5d138a5feed96"
+    },
+    {
+      "path": "privacy/index.html",
+      "bytes": 12020,
+      "sha256": "3ce9cb6d7e4e2da765541a76ee942307a70891de1f2129b37228bd831d25ea02"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 452,
+      "sha256": "e0b7b88caa72981b277d9155a1c6ac4aff1c869ebe2a6526285ae540c4f198de"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 484,
+      "sha256": "281733c92a8034868c64482af55685b7656dac58b05275a92a58abdf0f17285d"
+    }
+  ]
+}

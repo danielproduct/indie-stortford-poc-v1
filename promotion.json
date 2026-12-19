@@ -1,0 +1,22 @@
+{
+  "sourceCommit": "7facc247d885ed790fd43a0685b04674a43ac0fc",
+  "sourceBranch": "release/search-20261214",
+  "sourceArchiveSha256": "026920e0bf79070ddb7402bd6389801c2b4aba3daad060524519694d69252c4a",
+  "sourceDelta": "Enable search on the five canonical pages and publish sitemap. No directory, advertising or privacy changes.",
+  "previousProductionCommit": "55b51a4fcb0caa09ca8d5eb435632c4652f1a6bd",
+  "rollbackVersion": "30a824ca",
+  "artifactFingerprint": "e2523f0f22123c5088402ec75e80ae259cb1c13a6fe9d38e1b733ea5e46cd058",
+  "artifactFingerprintAlgorithm": "SHA256(JSON.stringify(path/sha256 entries sorted by path.localeCompare))",
+  "publicFiles": 22,
+  "runtimeFiles": 20,
+  "analyticsEnabled": true,
+  "advertisingEnabled": false,
+  "reviewMode": false,
+  "operatorApproved": true,
+  "robots": "index, follow for five pages",
+  "businesses": 42,
+  "profiles": 2,
+  "publishedCategories": 0,
+  "sitemapUrls": 5,
+  "acceptance": "Owner approved indexing and Google and Bing sitemap submission. Release guard, 40 tests and search-specific checks passed."
+}
